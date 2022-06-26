@@ -11,7 +11,7 @@ En este Sprint se espera resolver la conexión a base de datos prostgres, sobre 
 
 #Reunión día Martes 14/06/2020 ¿Que hicimos hasta el momento?: se logro configurar la conexión a postgres.
 
-¿Que planeamos hacer en los próximos días?: Comenzar con la clase Afiliado.
+¿Que planeamos hacer en los próximos días?: Comenzar con la clase Afiliado ISSUE #1 .
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Falta de tiempo.
 
@@ -30,7 +30,7 @@ ________________________________________________________________________________
 
 #Reunión día Martes 21/06/2020 ¿Que hicimos hasta el momento?: Se sigue configurando las clases "Afiliado" y "Afiliados".
 
-¿Que planeamos hacer en los próximos días?: Terminar Con las clases "Afiliados" y comenzar a desarrollar "Planes"
+¿Que planeamos hacer en los próximos días?: Terminar Con las clases "Afiliados" y comenzar a desarrollar "Planes" ISSUE #2
 
 ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Falta de tiempo y un viaje de valeria por el feriado.
 
