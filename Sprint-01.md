@@ -1,4 +1,6 @@
-## Reunión de planificación para el DÍA: 13/06/2020Inicio del sprint: 13/06/2020
+## Reunión de planificación para el DÍA: 13/06/2020
+
+Inicio del sprint: 13/06/2020
 
 Fin del sprint: 26/06/2020
 
