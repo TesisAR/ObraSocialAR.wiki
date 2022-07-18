@@ -4,8 +4,8 @@
 
 ### Scrums diarios(2 veces a la semana): martes 21/06/2022, jueves 30/06/2022 de 13hs a 14hs, viernes 01/07/2022 y sábado 27/06/2022 18hs a 19hs
 
-### En este Sprint se espera crear el dominio de "Plan", sobre el proyecto creado. 
-### ¿Que planeamos hacer en los próximos días?: Corregir algunos errores de compilación del dominio Afiliado y crear Clases De Plan y Planes.
+ En este Sprint se espera crear el dominio de "Plan", sobre el proyecto creado. 
+ ¿Que planeamos hacer en los próximos días?: Corregir algunos errores de compilación del dominio Afiliado y crear Clases De Plan y Planes.
 
 ¿Tuvimos algún inconveniente que nos impida realizar a cabo las tareas?: Falta de tiempo.
 
